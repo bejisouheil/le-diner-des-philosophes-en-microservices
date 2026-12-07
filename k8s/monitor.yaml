@@ -30,7 +30,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: monitor
-          image: ghcr.io/bejisouheil/dining-philosophers-microservices/monitor-service:latest
+          image: ghcr.io/bejisouheil/le-diner-des-philosophes-en-microservices/monitor-service:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8090

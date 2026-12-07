@@ -34,7 +34,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: supervisor
-          image: ghcr.io/bejisouheil/dining-philosophers-microservices/supervisor-service:latest
+          image: ghcr.io/bejisouheil/le-diner-des-philosophes-en-microservices/supervisor-service:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080

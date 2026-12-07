@@ -42,7 +42,7 @@ spec:
         fsGroup: 10001
       containers:
         - name: philosopher
-          image: ghcr.io/bejisouheil/dining-philosophers-microservices/philosopher-service:latest
+          image: ghcr.io/bejisouheil/le-diner-des-philosophes-en-microservices/philosopher-service:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8081

@@ -1,6 +1,6 @@
 # Le dîner des philosophes en microservices
 
-[![CI/CD](https://github.com/bejisouheil/dining-philosophers-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/bejisouheil/dining-philosophers-microservices/actions/workflows/ci.yml)
+[![CI/CD](https://github.com/bejisouheil/le-diner-des-philosophes-en-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/bejisouheil/le-diner-des-philosophes-en-microservices/actions/workflows/ci.yml)
 [![Licence : MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
 Du comportement naïf à l'exclusion mutuelle et à l'interblocage : le problème classique des philosophes, réalisé avec des microservices Spring Boot qui communiquent par messages HTTP.
@@ -168,7 +168,7 @@ kubectl apply -k k8s
 kubectl -n dining port-forward svc/monitor 8090:8090
 ```
 
-Les philosophes forment un StatefulSet : chaque pod a un nom stable (`philosopher-0` à `philosopher-4`) dont il tire son identifiant, et un disque où il garde l'état de ses jetons. Les images sont publiées par la CI sur `ghcr.io/bejisouheil/dining-philosophers-microservices`. La chaîne CI/CD déploie le tout sur un cluster jetable à chaque exécution et vérifie qu'un pod supprimé est remplacé sans violation.
+Les philosophes forment un StatefulSet : chaque pod a un nom stable (`philosopher-0` à `philosopher-4`) dont il tire son identifiant, et un disque où il garde l'état de ses jetons. Les images sont publiées par la CI sur `ghcr.io/bejisouheil/le-diner-des-philosophes-en-microservices`. La chaîne CI/CD déploie le tout sur un cluster jetable à chaque exécution et vérifie qu'un pod supprimé est remplacé sans violation.
 
 ## Structure du dépôt
 

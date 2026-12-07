@@ -6,7 +6,7 @@
 | --- | --- |
 | Cours | Conception Système, CY Tech, ING2 |
 | Équipe | Souheil BEJI, Mohamed OUHAB, Taimim JELOUALI |
-| Dépôt | <https://github.com/bejisouheil/dining-philosophers-microservices> |
+| Dépôt | <https://github.com/bejisouheil/le-diner-des-philosophes-en-microservices> |
 | Soutenance | 9 décembre 2026, 11 h 15 |
 
 ## Sommaire
