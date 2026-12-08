@@ -53,6 +53,7 @@ Le même `philosopher-service` exécute les six variantes du sujet. On choisit a
 **Technologies :** Java 21, Spring Boot 4, Maven, Resilience4j, Apache Curator et ZooKeeper, Apache Kafka, JUnit 5, Mockito, Awaitility, Testcontainers, Docker, Kubernetes, GitHub Actions, Prometheus et Grafana.
 
 ## Démarrer
+« Mac / Linux : voir « Avec Docker Compose » ci-dessous (docker compose up --build, puis http://localhost:8090). »
 
 ### Le plus rapide sous Windows : un seul script
 
